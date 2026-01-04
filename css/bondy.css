@@ -1,0 +1,233 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --dark-color: #19283f;
+  --main-color: #33d1cc;
+  --yellow-color: #ffc400;
+  --section-color: #eff7fa;
+}
+
+/* start navbar */
+
+.navbar {
+  background-color: var(--dark-color);
+}
+
+.navbar .navbar-brand {
+  color: white;
+}
+
+.navbar .nav-item .nav-link {
+  color: white;
+}
+
+.navbar .nav-item {
+  padding-left: 25px;
+}
+
+.navbar .nav-item .nav-link:hover,
+.navbar .nav-item .nav-link.active,
+.navbar .nav-item .nav-link:focus {
+  color: var(--main-color);
+  transition: 0.7s;
+}
+
+.navbar .search {
+  color: var(--main-color);
+  border-left: 1px solid var(--main-color);
+  margin-left: 10px;
+  /* padding: 10px; */
+}
+
+.navbar .navbar-toggler {
+  font-size: 25px;
+  border-color: white;
+}
+
+.navbar .navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar .btn:focus {
+  box-shadow: none;
+}
+
+/* end navbar */
+
+/* start landing */
+
+.landing {
+  background-color: var(--dark-color);
+  min-height: calc(100vh - 60px);
+  color: white;
+}
+
+.landing .main-btn {
+  width: 200px;
+  padding: 10px;
+  color: var(--yellow-color);
+}
+/* end landing */
+
+/* start serveces */
+
+.main-title::after {
+  content: "";
+  width: 120px;
+  height: 2px;
+  background-color: var(--main-color);
+  position: absolute;
+  bottom: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.content-card h3 {
+  color: var(--yellow-color);
+}
+
+.content-card p {
+  line-height: 1.7;
+}
+
+.features .icon-card {
+  height: 200px;
+}
+
+.features .icon-card i {
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.features .icon-card .number {
+  font-size: 12rem;
+  color: var(--section-color);
+}
+
+.features .icon-card .icon {
+  bottom: 10px;
+}
+
+.features .icon-card {
+  color: var(--main-color);
+}
+/* end serveces */
+
+/* portfolio */
+
+.portfolio {
+  background-color: var(--section-color);
+  padding: 40px 0;
+}
+
+.portfolio .box {
+  padding: 5px;
+  overflow: hidden;
+  position: relative;
+}
+
+.nav-list li a {
+  color: black;
+}
+
+.nav-list li a:not(.btn):hover {
+  color: red;
+  transition: 0.7s;
+}
+
+.nav-list li .btn {
+  color: var(--yellow-color);
+  width: 80px;
+}
+
+.portfolio .box::before {
+  content: attr(data-work);
+  position: absolute;
+  background-color: #33d1ccb9;
+  width: calc(100% - 10px);
+  height: calc(100% - 10px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: white;
+  transition: 0.3s;
+  transform: translateX(calc(-100% - 5px));
+}
+
+.portfolio .box:hover::before {
+  transform: translateX(0);
+}
+
+/* portfolio */
+
+.par {
+  max-width: 500px;
+}
+
+/* team */
+
+.team {
+  background-color: var(--section-color);
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 40px;
+}
+
+.team .main2-titel h3 {
+  color: var(--yellow-color);
+  font-size: 2rem;
+}
+
+.box .card-body {
+  background-color: var(--main-color);
+  color: #fff;
+}
+
+.box .card-text p {
+  padding: 15px 5px;
+}
+/* team */
+
+/* new */
+
+.new {
+    background-color: var(--dark-color);
+    padding: 30px 0 40px 0;
+}
+
+.new p {
+    color: #a8b9c0;
+}
+
+.new .btn {
+    color: var(--yellow-color);
+}
+
+/* new */
+
+
+/* our blog */
+
+.our-blog .btn {
+    color: var(--yellow-color);
+}
+
+/* our blog */
+
+/* footer */
+
+.footer-top {
+    background-color: var(--yellow-color);
+}
+
+.footer-med {
+    background-color: var(--dark-color);
+    width: 100%;
+}
+
+.fot-right a {
+    color: var(--yellow-color);
+}
+/* footer */

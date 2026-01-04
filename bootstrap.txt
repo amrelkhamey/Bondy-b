@@ -1,0 +1,15 @@
+d-none d-lg-block
+
+this main: 
+display: none;
+display-larg: block;
+
+
+content: "";
+width: 120px;
+height: 2px;
+background-color: var(--main-color);
+position: absolute;
+bottom: -20px;
+left: 50%;
+transform: translateX(-50%);
